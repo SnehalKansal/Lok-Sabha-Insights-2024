@@ -180,53 +180,8 @@ python State_competition.py
 - **States with Complete BJP Dominance**: 7 states/UTs
 - **BJP-INC Competitive States**: 6 states with close contests
 
-## 🔧 Customization
 
-### Modifying Data Collection
-- Update URLs in Python scripts for different election cycles
-- Adjust scraping parameters in `Runnables/` scripts
-- Modify data processing logic for additional insights
 
-### Customizing Visualizations
-- Edit Tableau dashboard configurations
-- Update CSS variables in `style.css` for theme changes
-- Modify interactive elements in `script.js`
 
-## 🤝 Contributing
 
-Contributions are welcome! Here's how you can help:
 
-1. **Fork the repository**
-2. **Create a feature branch**: `git checkout -b feature/AmazingFeature`
-3. **Commit changes**: `git commit -m 'Add AmazingFeature'`
-4. **Push to branch**: `git push origin feature/AmazingFeature`
-5. **Open a Pull Request**
-
-### 🐛 Reporting Issues
-- Use GitHub Issues for bug reports
-- Include detailed steps to reproduce
-- Provide system information and error logs
-
-## 📜 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
-## 🙏 Acknowledgments
-
-- **Election Commission of India** for providing comprehensive electoral data
-- **Tableau Public** for powerful visualization capabilities
-- **Python Community** for excellent libraries and tools
-- **Open Source Contributors** who make projects like this possible
-
-## 📞 Contact
-
-**Sneha Kansal**
-- GitHub: [@SnehaKansal](https://github.com/SnehaKansal)
-- Project Link: [Lok Sabha 2024 Insights](https://github.com/SnehaKansal/Lok-Sabha24-Insights)
-
----
-
-<div align="center">
-  <p><strong>Made with ❤️ for Indian Democracy</strong></p>
-  <p><em>Empowering citizens through data-driven insights into electoral processes</em></p>
-</div>
